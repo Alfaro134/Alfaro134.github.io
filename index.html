@@ -3,19 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Josué Alfaro · Juegos</title>
+<title>Trinidad Tech · Juegos</title>
+<meta name="description" content="Trinidad Tech: juegos independientes para Android. El Ascenso: Fútbol 2027 y Merge Brew.">
 <style>
-  body { font-family: system-ui, sans-serif; background: #1f1712; color: #f5ead9; margin: 0; display: grid; place-items: center; min-height: 100vh; }
-  main { max-width: 520px; padding: 24px; text-align: center; }
-  h1 { color: #ffc94d; }
-  a { color: #ffc94d; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #15110e; color: #f5ead9; margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  header { text-align: center; padding: 48px 16px 24px; }
+  header h1 { margin: 0; font-size: 2rem; color: #ffc94d; letter-spacing: .02em; }
+  header p { margin: 8px 0 0; color: #cbbba4; }
+  main { width: 100%; max-width: 640px; padding: 0 16px 32px; display: grid; gap: 16px; }
+  .juego { background: #221a14; border: 1px solid #3a2d22; border-radius: 14px; padding: 20px 22px; }
+  .juego h2 { margin: 0 0 6px; font-size: 1.3rem; color: #fff3df; }
+  .juego p { margin: 0 0 14px; line-height: 1.5; color: #e6d8c3; }
+  .enlaces { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  a { color: #ffc94d; text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  .boton { background: #ffc94d; color: #15110e; font-weight: 600; padding: 6px 14px; border-radius: 999px; }
+  .boton:hover, .boton:focus { text-decoration: none; background: #ffd873; }
+  footer { margin-top: auto; padding: 24px 16px; color: #8f806c; font-size: .85rem; text-align: center; }
 </style>
 </head>
 <body>
+<header>
+  <h1>Trinidad Tech</h1>
+  <p>Juegos independientes para Android</p>
+</header>
 <main>
-  <h1>Merge Brew</h1>
-  <p>Juego de cafetería para Android por Josué Alfaro.</p>
-  <p><a href="https://play.google.com/store/apps/details?id=com.alfaro.mergebrew">Google Play</a> · <a href="https://alfaro134.github.io/merge-brew-privacidad/">Política de privacidad</a></p>
+  <section class="juego">
+    <h2>El Ascenso: Fútbol 2027</h2>
+    <p>Modo carrera de fútbol: empiezas en un club modesto, juegas cada partido completo y tomas las decisiones que te llevan hasta la cima.</p>
+    <div class="enlaces">
+      <a class="boton" href="https://play.google.com/store/apps/details?id=com.elascenso.modocarrera">Google Play</a>
+      <a href="https://alfaro134.github.io/el-ascenso-legal/privacidad.html">Política de privacidad</a>
+      <a href="https://alfaro134.github.io/el-ascenso-legal/terminos.html">Términos</a>
+    </div>
+  </section>
+  <section class="juego">
+    <h2>Merge Brew: Juego de Café</h2>
+    <p>Juego de cafetería para Android.</p>
+    <div class="enlaces">
+      <a class="boton" href="https://play.google.com/store/apps/details?id=com.alfaro.mergebrew">Google Play</a>
+      <a href="https://alfaro134.github.io/merge-brew-privacidad/">Política de privacidad</a>
+    </div>
+  </section>
 </main>
+<footer>© 2026 Trinidad Tech</footer>
 </body>
 </html>
